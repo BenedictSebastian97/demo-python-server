@@ -1,0 +1,14 @@
+{
+    "message": "This is sample JSON data served from the container",
+    "container": {
+        "os": "Ubuntu",
+        "server": "Python HTTP Server",
+        "port": 52318
+    },
+    "students": [
+        {"name": "Alice", "grade": "A"},
+        {"name": "Bob", "grade": "B+"},
+        {"name": "Charlie", "grade": "A-"}
+    ],
+    "timestamp": "2024-01-01T00:00:00Z"
+}

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demo Development Server</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🐳 Docker Development Server Demo</h1>
+        <p>This page is served from inside a Docker container!</p>
+        
+        <div class="info-box">
+            <h2>What's happening?</h2>
+            <ul>
+                <li>Ubuntu container running on Docker</li>
+                <li>Python HTTP server on port 52318</li>
+                <li>Port forwarded to host machine</li>
+                <li>Files served from container filesystem</li>
+            </ul>
+        </div>
+
+        <div class="demo-section">
+            <h2>Interactive Demo</h2>
+            <button onclick="showAlert()">Click me!</button>
+            <p id="timestamp"></p>
+        </div>
+
+        <footer>
+            <p>Access other files: <a href="/data.json">data.json</a> | <a href="/readme.txt">readme.txt</a></p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
